@@ -1,0 +1,28 @@
+A Drawer Left Ajar  ·  Second arrangement
+An original instrumental in three scenes
+
+Piano
+Salamander Grand Piano V3 by Alexander Holm
+https://archive.org/details/SalamanderGrandPianoV3
+Creative Commons Attribution 3.0
+https://creativecommons.org/licenses/by/3.0/
+The piano recordings were excerpted, retuned where needed, shaped for phrasing and mixed with room reflections.
+
+Additional instrument recordings
+
+VSCO 2 Community Edition by Versilian Studios and contributors
+Clarinet, flute, solo violin, cellos, double bass
+https://github.com/sgossner/VSCO-2-CE
+
+Versilian Community Sample Library by Sam Gossner and contributors
+Marimba and woodblock
+https://github.com/sgossner/VCSL
+
+FreePats
+Spanish Classical Guitar and Button Accordion HN
+https://github.com/freepats/spanish-classical-guitar
+https://github.com/freepats/button-accordion-HN
+
+Swirly Drums by Karoryfer Samples
+Brushed snare
+https://github.com/sfzinstruments/karoryfer.swirly-drums

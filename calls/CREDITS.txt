@@ -1,0 +1,29 @@
+Bird calls on the wandering house
+
+Each call is a short passage of a field recording. Each was trimmed, band-limited to the bird's range, cleaned of some hiss
+and brought to a common loudness; nothing was pitched, stretched or layered. The cuts are made by tools/cutcalls.py.
+
+National Park Service (public domain)
+Recorded in Rocky Mountain National Park by Jacob Job, Colorado State University and the NPS Natural Sounds and Night Skies Division.
+https://www.nps.gov/romo/learn/photosmultimedia/soundlibrary.htm
+  Mountain bluebird    call, Upper Beaver Meadows, 23 May 2017    romo-MOBLROMO5232017UppearBeaverMeadows.mp3
+  Steller's jay        call, Green Mountain Trail, 23 June 2015   romo-STJAROMO6232015GreenMountainTrail.mp3
+  Barn swallow         song, Cub Lake Trailhead, 30 May 2017      romo-BASW2ROMO5302017CubLakeTrailhead.mp3
+  Clark's nutcracker   call, Gem Lake Trail, 25 May 2016          romo-CLNUROMO5252016GemLakeTrail2.mp3
+  Mountain chickadee   call, Cub Lake Trail, 24 June 2015         romo-MOCHROMO6242015CubLakeTrail.mp3
+  Northern flicker     call, Moraine Park, 29 June 2015           romo-NOFLROMO06292015MorainePark.mp3 (two calls, the pause between them shortened)
+
+iNaturalist, Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  White-tailed ptarmigan   (c) Simone Littledale, Vancouver Island, 30 July 2025    https://www.inaturalist.org/observations/302791039
+  Common loon              (c) Zoe O., Peace River, British Columbia, 15 July 2025  https://www.inaturalist.org/observations/331024482
+
+iNaturalist, no rights reserved (CC0)
+  Great blue heron     Colton Johnstone, Tiny, Ontario, 10 April 2021           https://www.inaturalist.org/observations/73551760
+  Great horned owl     John Kenny, Berkeley, California, 8 August 2023          https://www.inaturalist.org/observations/177340038
+  Spotted towhee       rdclark86, Fort Garland, Colorado, 15 May 2022           https://www.inaturalist.org/observations/117160338
+
+xeno-canto, Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
+  Bufflehead           Andrew Spencer, XC203984, Elwha River mouth, Washington, 26 November 2014    https://xeno-canto.org/203984
+  This licence allows non-commercial use only, and the excerpt (calls/bufflehead.mp3) is offered under the same licence.
+  If the site ever becomes commercial, replace this clip: no public-domain or CC BY recording of a bufflehead was found (December 2026).
+  The score in the page (CALLS.bufflehead) is a synthesised stand-in, shaped on this recording and on XC361920 by Paul Marvin.
